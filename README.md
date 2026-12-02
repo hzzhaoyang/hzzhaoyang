@@ -10,13 +10,13 @@
 
 ## 从这里开始
 
-### 🛠️ [数据分析 Skill](https://github.com/hzzhaoyang/data-analysis-general)
+### 🛠️ [AI 数据分析师 Skill](https://github.com/hzzhaoyang/data-analysis-general)
 
-给 AI 分析数据补上必要的检查：先对齐业务口径，再展开计算与分析，让结果有依据、计算可复核。
+说出业务问题，让 AI 利用现有数据与工具，核对口径、执行分析、解释结果。
 
 支持经营诊断、客户复购、销量预测等任务。做预测时，通过滚动回测比较基线，检查误差与偏差。
 
-[查看使用说明](https://github.com/hzzhaoyang/data-analysis-general#readme) · [下载使用](https://github.com/hzzhaoyang/data-analysis-general/releases) · [反馈问题](https://github.com/hzzhaoyang/data-analysis-general/issues)
+[查看使用说明](https://github.com/hzzhaoyang/data-analysis-general#readme) · [看计算示例](https://github.com/hzzhaoyang/data-analysis-general#计算示例) · [下载使用](https://github.com/hzzhaoyang/data-analysis-general/releases) · [反馈问题](https://github.com/hzzhaoyang/data-analysis-general/issues)
 
 ## 最近在研究：Agent Harness
 
