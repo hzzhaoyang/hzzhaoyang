@@ -1,4 +1,4 @@
-# 向量思维
+<img src="https://raw.githubusercontent.com/hzzhaoyang/hzzhaoyang/main/profile-banner.png" alt="向量思维：AI + BI Agent 核心负责人" width="100%" />
 
 **企业级数据 Agent 产品 Leader，10+ 年软件行业经验。**
 
