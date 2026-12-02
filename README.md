@@ -31,3 +31,9 @@
 ## 更多内容
 
 [小红书：向量思维](https://xhslink.cn/o/1hxRD5Bg3sH) · [抖音：向量思维](https://v.douyin.com/XXkFu6JOHmQ/)
+
+**公众号：向量思维ZY**
+
+微信扫描二维码关注；也可在微信搜索「向量思维ZY」。
+
+<img src="https://raw.githubusercontent.com/hzzhaoyang/hzzhaoyang/main/wechat-qrcode.jpg" alt="向量思维ZY公众号二维码" width="240" />
