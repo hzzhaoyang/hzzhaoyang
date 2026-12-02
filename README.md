@@ -1,39 +1,53 @@
 # 向量思维
 
-**AI + BI Agent 核心负责人，10 年以上行业经验。**
+**企业级数据 Agent 产品 Leader，10+ 年软件行业经验。**
 
-深度思考是 AI 时代的核心价值。
+深耕 AI + BI，拥有丰富的 Agent 落地经验。做产品，也深入研究 Agent 背后的运行机制。
 
-拥有丰富的 AI Agent 落地与踩坑经验，关注从原型到企业实际应用的系统搭建、工程取舍与效果验证。
+基于公开论文、官方文档与开源项目，拆解上下文、记忆、工具与评测机制，讲清设计依据、适用条件与工程取舍。
 
-## 实践与关注方向
+**深度思考是 AI 时代的核心价值。**
 
-- **AI + BI Agent 落地**：结合真实业务需求，分享项目推进中的设计判断、踩坑经验与解决方法。
-- **企业级数据 Agent 系统搭建**：围绕业务数据、分析工具和知识库，讨论系统如何搭建、集成并在企业场景中运行。
-- **Agent Harness 架构与工程实践**：深入讨论 Agent 循环、工具系统、上下文管理、长期记忆与会话隔离，以及这些机制在落地中的取舍。
+## 从这里开始
 
-## 公开项目
+### 🛠️ [数据分析 Skill](https://github.com/hzzhaoyang/data-analysis-general)
 
-### [数据分析助手 · data-analysis-general](https://github.com/hzzhaoyang/data-analysis-general)
+给 AI 分析数据补上必要的检查：先对齐业务口径，再展开计算与分析，让结果有依据、计算可复核。
 
-面向经营分析的 Skill，将业务问题转化为可核验的数据口径、分析过程和决策依据。
+支持经营诊断、客户复购、销量预测等任务。做预测时，通过滚动回测比较基线，检查误差与偏差。
 
-- 核对指标定义、统计期间与数据粒度。
-- 拆解经营变化，分析客户复购。
-- 通过滚动回测比较销量预测基线，报告误差与偏差。
+[查看使用说明](https://github.com/hzzhaoyang/data-analysis-general#readme) · [下载使用](https://github.com/hzzhaoyang/data-analysis-general/releases) · [反馈问题](https://github.com/hzzhaoyang/data-analysis-general/issues)
 
-[查看项目与使用说明](https://github.com/hzzhaoyang/data-analysis-general#readme) · [下载发布版本](https://github.com/hzzhaoyang/data-analysis-general/releases) · [反馈问题](https://github.com/hzzhaoyang/data-analysis-general/issues)
+## 最近在研究：Agent Harness
 
-## 这里会沉淀什么
+模型之外，究竟是什么让 Agent 能够持续完成任务？
 
-从技术研究和实际项目中，逐步沉淀可复用的 Skill、工作流、深度技术教程与文档。公开材料尽量说明依据、验证方式和适用范围，方便理解、复核与使用。
+我结合公开论文、官方文档与开源项目，拆解这些具体问题：
 
-## 更多内容
+- **上下文管理**：历史越来越长，怎样压缩信息，又不丢掉关键要求和执行状态？
+- **长期记忆**：哪些经验值得保存，什么时候应该召回，旧经验失效后怎样退出？
+- **工具系统**：工具越来越多，怎样发现、加载和调用，怎样检查调用结果？
+- **会话与权限**：多个任务同时推进，怎样划清历史、工作区和资源访问边界？
+- **评测与验证**：怎样建立测试任务和对照基线，判断一次改动有没有改善效果？
 
-[小红书：向量思维](https://xhslink.cn/o/1hxRD5Bg3sH) · [抖音：向量思维](https://v.douyin.com/XXkFu6JOHmQ/)
+已有内容包括 **11 个主流 Agent 的 Harness 设计拆解、12 种 Harness 设计模式、长期记忆架构、Session 隔离与上下文阶梯降级**。
 
-**公众号：向量思维ZY**
+讲清机制，也讲清选择这些设计的理由和代价。
 
-微信扫描二维码关注；也可在微信搜索「向量思维ZY」。
+## 边做边沉淀
 
-<img src="https://raw.githubusercontent.com/hzzhaoyang/hzzhaoyang/main/wechat-qrcode.jpg" alt="向量思维ZY公众号二维码" width="240" />
+把研究与独立实践中值得复用的部分，整理成：
+
+- **Skills 与工作流**：可以直接尝试的任务方法。
+- **深度技术文档**：从具体问题出发，讲清机制、设计与验证。
+- **技术图解与视频**：把复杂的 Agent 系统拆开讲明白。
+
+成熟一份，公开一份。
+
+## 找到我
+
+[小红书 · 向量思维](https://xhslink.cn/o/1hxRD5Bg3sH) · [抖音 · 向量思维](https://v.douyin.com/XXkFu6JOHmQ/)
+
+**微信公众号：向量思维ZY**
+
+<img src="https://raw.githubusercontent.com/hzzhaoyang/hzzhaoyang/main/wechat-qrcode.jpg" alt="向量思维ZY公众号二维码" width="220" />
