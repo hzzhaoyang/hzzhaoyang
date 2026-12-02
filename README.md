@@ -12,9 +12,9 @@
 
 ### 🛠️ [AI 数据分析师 Skill](https://github.com/hzzhaoyang/data-analysis-general)
 
-说出业务问题，让 AI 利用现有数据与工具，核对口径、执行分析、解释结果。
+这是一套沉淀自经典数据分析著作与行业专业框架的 AI 分析技能。 它跳出简单公式运算的局限，为大模型注入系统化的分析思维：从业务现状的经营诊断入手，经由规范的统计建模、数据校验，最终落地到趋势预测与可执行的业务决策。
 
-支持经营诊断、客户复购、销量预测等任务。做预测时，通过滚动回测比较基线，检查误差与偏差。
+很多 AI 工具只会响应指令、输出计算结果；而这套 Skill，目标是让 AI 拥有分析师的思考逻辑 —— 面对真实业务问题，懂得怎么拆解、怎么取证、怎么校验假设、怎么权衡结论，做到**会计算，更会分析、验证与独立判断**。
 
 [查看使用说明](https://github.com/hzzhaoyang/data-analysis-general#readme) · [看计算示例](https://github.com/hzzhaoyang/data-analysis-general#计算示例) · [下载使用](https://github.com/hzzhaoyang/data-analysis-general/releases) · [反馈问题](https://github.com/hzzhaoyang/data-analysis-general/issues)
 
